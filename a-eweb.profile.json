@@ -1,0 +1,69 @@
+{
+  "site": "bimchospitalkuta",
+  "originalUrl": "https://bimcbali.com/kuta",
+  "originalDomain": "bimcbali.com",
+  "siteType": "single-page",
+  "industry": "hospital",
+  "autoDeploy": false,
+  "fonts": {
+    "logoFont": "Frutiger (logo lettering); Hind is the closest open match",
+    "allowed": [
+      "Hind"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#0360A9",
+      "#D81F26"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": [
+      ".journey"
+    ]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#16",
+    "supporting": [
+      "#18",
+      "#4"
+    ],
+    "layout": [
+      "#64"
+    ],
+    "interaction": [
+      "#71"
+    ]
+  },
+  "notes": [
+    "Header is sticky so the emergency number is always one tap away",
+    "Breathing space of 22 to 40px between sections (--rest) and a 5px seam between panels and photos inside a section (--seam), both asked for by the client",
+    "No play or pause buttons and no slide numbers",
+    ".journey wraps five screens of one window height each (home, head, chest, belly, knees), so the body can stay in view behind them. Each screen inside it is one window tall."
+  ]
+}

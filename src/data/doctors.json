@@ -1,0 +1,1338 @@
+[
+ {
+  "slug": "dr-a-a-gede-ocha-rama-kharisma-putra-sp-p",
+  "name": "dr. A. A. Gede Ocha Rama Kharisma Putra, Sp.P",
+  "specialty": "Pulmonology",
+  "title": "Pulmonologist",
+  "about": [
+   "dr. A. A. Gede Ocha Rama Kharisma Putra, Sp.P is a Pulmonologist consulting at BIMC Nusa Dua and BIMC Kuta. He diagnoses and treats asthma, COPD, pneumonia, tuberculosis and other lung conditions, with a special interest in sleep-related breathing disorders and smoking cessation. He uses spirometry, bronchoscopy and inhalation therapy to give patients a clear diagnosis and a practical treatment plan."
+  ],
+  "languages": "Indonesian, English",
+  "school": "Udayana University, 2014",
+  "education": [
+   {
+    "title": "Pulmonology & Respiratory Medicine",
+    "meta": "2021"
+   },
+   {
+    "title": "Medical Doctor (MD)",
+    "meta": "2014 · Udayana University, Denpasar"
+   }
+  ],
+  "memberships": [
+   "Indonesian Society of Respirology (PDPI), Central Board – Sleep-Related Breathing Disorders Working Group, 2024–2027",
+   "Indonesian Society of Respirology (PDPI), Bali Branch – Public Relations & Community Service, 2024–2027"
+  ],
+  "conditions": [
+   "Asthma",
+   "Chronic obstructive pulmonary disease (COPD)",
+   "Pneumonia",
+   "Tuberculosis",
+   "Pleural effusion",
+   "Coughing up blood",
+   "Sleep-related breathing disorders",
+   "Smoking and nicotine dependence"
+  ],
+  "treatments": [
+   "Spirometry",
+   "Bronchoscopy",
+   "Bronchodilator test",
+   "Inhalation and nebuliser therapy",
+   "Pleural fluid drainage (thoracentesis)",
+   "Transthoracic needle aspiration/biopsy",
+   "Smoking cessation programme"
+  ]
+ },
+ {
+  "slug": "dr-a-a-ayu-githasari-dewi-sp-m",
+  "name": "dr. A.A Ayu Githasari Dewi, Sp.M",
+  "specialty": "Ophthalmology",
+  "title": "Ophthalmologist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-a-a-ayu-srikandhyawati-karang-sp-kfr",
+  "name": "dr. A.A. Ayu Srikandhyawati Karang, Sp.KFR",
+  "specialty": "Physical Medicine & Rehabilitation",
+  "title": "Physical Medicine and Rehabilitation",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Physical Medicine & Rehabilitation Association (PERDOSRI)"
+  ],
+  "conditions": [
+   "Musculoskeletal pain",
+   "Post-injury rehabilitation",
+   "Mobility issues",
+   "Stroke recovery"
+  ],
+  "treatments": [
+   "Physical therapy",
+   "Rehabilitation programme",
+   "Functional assessment"
+  ]
+ },
+ {
+  "slug": "dr-agus-eka-wiradiputra-m-biomed-sp-ot-cf-hip-and-knee-aifo-k",
+  "name": "dr. Agus Eka Wiradiputra, M.Biomed, Sp.OT, CF Hip and Knee, AIFO-K",
+  "specialty": "Orthopedics",
+  "title": "Orthopedic Surgeon, Hip & Knee",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-ahmad-nur-aulia-sp-pd",
+  "name": "dr. Ahmad Nur Aulia, Sp.PD",
+  "specialty": "Internal Medicine",
+  "title": "Internal Medicine Specialist",
+  "about": [
+   "dr. Ahmad Nur Aulia, Sp.PD is an Internal Medicine Specialist at BIMC Kuta and BIMC Nusa Dua. He diagnoses and manages a wide range of adult medical conditions, from infections and digestive complaints to long-term illnesses such as diabetes, hypertension and high cholesterol. He works with BIMC's laboratory, imaging and specialist teams so that patients receive coordinated care and a clear follow-up plan."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Internal Medicine (PAPDI)"
+  ],
+  "conditions": [
+   "Fever and infections",
+   "Diabetes",
+   "Hypertension",
+   "High cholesterol",
+   "Stomach and digestive complaints",
+   "Dengue fever",
+   "Fatigue and general health concerns"
+  ],
+  "treatments": [
+   "Internal medicine consultation",
+   "Chronic disease management",
+   "Health screening review",
+   "Inpatient care",
+   "Laboratory and imaging interpretation"
+  ]
+ },
+ {
+  "slug": "dr-bagus-gede-krisna-astayogi-sp-ot",
+  "name": "dr. Bagus Gede Krisna Astayogi, Sp.OT",
+  "specialty": "Orthopedics",
+  "title": "Orthopedic and Traumatology",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Orthopedic Association (PABOI)"
+  ],
+  "conditions": [
+   "Fractures & trauma",
+   "Joint & knee pain",
+   "Sports injuries",
+   "Back & spine pain",
+   "Arthritis"
+  ],
+  "treatments": [
+   "Arthroscopy",
+   "Joint replacement",
+   "Fracture fixation"
+  ]
+ },
+ {
+  "slug": "dr-christian-mmrs-mh-sp-gk",
+  "name": "dr. Christian, MMRS, MH, Sp.GK",
+  "specialty": "Clinical Nutrition",
+  "title": "Clinical Nutrition Specialist",
+  "about": [
+   "dr. Christian, MMRS, MH, Sp.GK is a Clinical Nutrition Specialist at BIMC Kuta and BIMC Nusa Dua. He assesses each patient's nutritional needs and designs medical nutrition plans for weight management, diabetes, high cholesterol and recovery from illness or surgery. He works alongside BIMC's physicians and inpatient teams so that nutrition actively supports every patient's treatment and long-term health."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Clinical Nutrition Physicians (PDGKI)"
+  ],
+  "conditions": [
+   "Overweight and obesity",
+   "Underweight and malnutrition",
+   "Diabetes",
+   "High cholesterol",
+   "Nutrition during illness or after surgery",
+   "Food-related digestive complaints"
+  ],
+  "treatments": [
+   "Nutritional assessment",
+   "Medical nutrition therapy",
+   "Weight management programmes",
+   "Diet planning for chronic disease",
+   "Inpatient nutrition support"
+  ]
+ },
+ {
+  "slug": "dr-christina-kurniasih-m-biomed-sp-tht-kl",
+  "name": "dr. Christina Kurniasih, M.Biomed., Sp.THT-KL",
+  "specialty": "ENT (Otorhinolaryngology)",
+  "title": "Otorhinolaryngologist (ENT)",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Otorhinolaryngology Head & Neck Surgery (PERHATI-KL)"
+  ],
+  "conditions": [
+   "Tonsillitis",
+   "Sinus infection",
+   "Hoarseness",
+   "Rhinitis",
+   "Nasal polyps",
+   "Ear infection"
+  ],
+  "treatments": [
+   "Nasal endoscopy",
+   "Tonsillectomy",
+   "Hearing assessment"
+  ]
+ },
+ {
+  "slug": "dr-dr-cokorda-gde-oka-dharmayuda-sp-ot-k-knee-hip",
+  "name": "Dr. dr. Cokorda Gde Oka Dharmayuda, Sp.OT (K) Knee & Hip",
+  "specialty": "Orthopedics",
+  "title": "Orthopedic and Traumatology",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Orthopedic Association (PABOI)"
+  ],
+  "conditions": [
+   "Fractures & trauma",
+   "Joint & knee pain",
+   "Sports injuries",
+   "Back & spine pain",
+   "Arthritis"
+  ],
+  "treatments": [
+   "Arthroscopy",
+   "Joint replacement",
+   "Fracture fixation"
+  ]
+ },
+ {
+  "slug": "dr-dr-dewa-ayu-mas-shintya-dewi-sp-an-ti",
+  "name": "Dr. dr. Dewa Ayu Mas Shintya Dewi, Sp.An-TI",
+  "specialty": "Anesthesiology & Pain Management",
+  "title": "Anaesthesiologist & Intensive Care Specialist",
+  "about": [
+   "Dr. dr. Dewa Ayu Mas Shintya Dewi, Sp.An-TI is an Anaesthesiologist and Intensive Care Specialist at BIMC Nusa Dua and BIMC Kuta. She provides anaesthesia and sedation for surgical and diagnostic procedures, perioperative pain control and care for critically ill patients. She works closely with BIMC's surgical and emergency teams to keep patients safe and comfortable before, during and after surgery."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Anesthesiology & Intensive Therapy (PERDATIN)"
+  ],
+  "conditions": [
+   "Preparation for surgery",
+   "Pain after surgery",
+   "Acute pain",
+   "Critical illness needing intensive care",
+   "Sedation for diagnostic procedures"
+  ],
+  "treatments": [
+   "General anaesthesia",
+   "Regional and spinal anaesthesia",
+   "Procedural sedation",
+   "Post-operative pain management",
+   "Intensive care"
+  ]
+ },
+ {
+  "slug": "dr-dr-i-gusti-ngurah-wien-aryana-sp-ot-k-sport",
+  "name": "Dr. dr. I Gusti Ngurah Wien Aryana, Sp.OT (K) Sport",
+  "specialty": "Orthopedics",
+  "title": "Orthopedic & Trauma Surgery, Arthroscopic Reconstruction",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Orthopedic Association (PABOI)"
+  ],
+  "conditions": [
+   "Fractures & trauma",
+   "Joint & knee pain",
+   "Sports injuries",
+   "Back & spine pain",
+   "Arthritis"
+  ],
+  "treatments": [
+   "Arthroscopy",
+   "Joint replacement",
+   "Fracture fixation"
+  ]
+ },
+ {
+  "slug": "dr-dr-i-gusti-putu-suka-aryana-sp-pd-kger-finasim",
+  "name": "Dr. dr. I Gusti Putu Suka Aryana, Sp.PD-Kger, FINASIM",
+  "specialty": "Internal Medicine",
+  "title": "Internist Geriatrician",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Internal Medicine (PAPDI)"
+  ],
+  "conditions": [
+   "Diabetes",
+   "Hypertension",
+   "Infections",
+   "Digestive complaints",
+   "Thyroid disorders"
+  ],
+  "treatments": [
+   "Health screening",
+   "Chronic disease management",
+   "Diagnostic work-up"
+  ]
+ },
+ {
+  "slug": "dr-dr-i-nyoman-putu-riasa-sp-bp-re-k",
+  "name": "Dr. dr. I Nyoman Putu Riasa, Sp.BP-RE (K)",
+  "specialty": "Plastic & Reconstructive Surgery",
+  "title": "Plastic, Reconstructive and Aesthetic Surgery",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Association of Plastic Reconstructive & Aesthetic Surgeons (PERAPI)"
+  ],
+  "conditions": [
+   "Trauma reconstruction",
+   "Congenital differences",
+   "Aesthetic concerns",
+   "Burns"
+  ],
+  "treatments": [
+   "Reconstructive surgery",
+   "Aesthetic procedures",
+   "Microsurgery"
+  ]
+ },
+ {
+  "slug": "dr-dr-ketut-putu-yasa-sp-b-sp-btkv-k-fics",
+  "name": "Dr. dr. Ketut Putu Yasa, Sp.B., Sp.BTKV (K), FICS",
+  "specialty": "Thoracic & Cardiovascular Surgery",
+  "title": "Thorax-Cardiac-Vascular and Endovascular Surgery",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Association of Thoracic, Cardiac & Vascular Surgeons (HBTKVI)"
+  ],
+  "conditions": [
+   "Coronary artery disease",
+   "Valve disease",
+   "Vascular disorders",
+   "Thoracic conditions"
+  ],
+  "treatments": [
+   "Bypass surgery",
+   "Valve surgery",
+   "Vascular & endovascular surgery"
+  ]
+ },
+ {
+  "slug": "dr-dr-made-bramantya-karna-sp-ot-k",
+  "name": "Dr. dr. Made Bramantya Karna, Sp.OT (K)",
+  "specialty": "Orthopedics",
+  "title": "Orthopedic (Hand, Upper Limb & Microsurgery)",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "Udayana University, 1998",
+  "education": [
+   {
+    "title": "Orthopedic & Traumatology (Sp.OT)",
+    "meta": "2004 · Airlangga University, Surabaya"
+   },
+   {
+    "title": "Medical Doctor",
+    "meta": "1998 · Udayana University, Bali"
+   }
+  ],
+  "memberships": [
+   "Indonesian Medical Association",
+   "American Society for Surgery of the Hand",
+   "American Academy of Orthopedic Surgeons",
+   "Indonesian Orthopedic Association"
+  ],
+  "conditions": [
+   "Fractures & trauma",
+   "Joint & knee pain",
+   "Sports injuries",
+   "Back & spine pain",
+   "Arthritis"
+  ],
+  "treatments": [
+   "Arthroscopy",
+   "Joint replacement",
+   "Fracture fixation"
+  ]
+ },
+ {
+  "slug": "dr-gede-candra-yogiswara-sp-an-ti",
+  "name": "dr. Gede Candra Yogiswara, Sp.An-TI",
+  "specialty": "Anesthesiology & Pain Management",
+  "title": "Anesthesiology & Intensive Therapy",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Anesthesiology & Intensive Therapy (PERDATIN)"
+  ],
+  "conditions": [
+   "Chronic pain",
+   "Acute pain",
+   "Peri-operative care"
+  ],
+  "treatments": [
+   "General & regional anaesthesia",
+   "Interventional pain management",
+   "Critical care"
+  ]
+ },
+ {
+  "slug": "dr-gede-sukma-pranata-darma-sp-b",
+  "name": "dr. Gede Sukma Pranata Darma, Sp.B",
+  "specialty": "General Surgery",
+  "title": "General Surgeon",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-gede-surya-ambara-sp-jp-fiha",
+  "name": "dr. Gede Surya Ambara, Sp.JP, FIHA",
+  "specialty": "Cardiology",
+  "title": "Cardiologist",
+  "about": [
+   "dr. Gede Surya Ambara, Sp.JP, FIHA is a Cardiologist consulting at BIMC Nusa Dua and BIMC Kuta. He treats hypertension, heart rhythm problems such as atrial fibrillation, coronary artery disease, heart failure and valve disease, and follows up patients after stenting, bypass surgery or pacemaker implantation. He also manages blood-clot conditions such as deep vein thrombosis and pulmonary embolism."
+  ],
+  "languages": "Indonesian, English",
+  "school": "Udayana University, 2014",
+  "education": [
+   {
+    "title": "Cardiology & Vascular Medicine",
+    "meta": "2023 · Udayana University, Denpasar"
+   },
+   {
+    "title": "Medical Doctor (MD)",
+    "meta": "2014 · Udayana University, Denpasar"
+   }
+  ],
+  "memberships": [
+   "Fellow, Indonesian Heart Association (FIHA), 2024",
+   "Indonesian Heart Association (PERKI), Bali Branch, 2023–present"
+  ],
+  "conditions": [
+   "Hypertension",
+   "Palpitations and atrial fibrillation",
+   "Coronary artery disease",
+   "Heart failure",
+   "Heart valve disease",
+   "Deep vein thrombosis",
+   "Pulmonary embolism",
+   "Peripheral artery disease"
+  ],
+  "treatments": [
+   "Cardiac consultation",
+   "Follow-up after coronary stent or bypass surgery",
+   "Follow-up after heart valve surgery",
+   "Pacemaker and ICD follow-up",
+   "Blood-clot (anticoagulation) management",
+   "Cardiovascular risk management"
+  ]
+ },
+ {
+  "slug": "dr-gede-wara-samsarga-sp-b-p-r-e-subsp-km-k-fics",
+  "name": "dr. Gede Wara Samsarga, Sp.B.P.R.E., Subsp.KM(K), FICS",
+  "specialty": "Plastic & Reconstructive Surgery",
+  "title": "Plastic, Reconstructive & Aesthetic Surgeon – Craniomaxillofacial Consultant",
+  "about": [
+   "dr. Gede Wara Samsarga, Sp.B.P.R.E., Subsp.KM(K), FICS is a Plastic, Reconstructive and Aesthetic Surgeon and Craniomaxillofacial Consultant at BIMC Nusa Dua and BIMC Kuta. He treats facial and jaw fractures, trauma and reconstructive problems, and performs aesthetic surgery. Following a craniomaxillofacial fellowship at Showa University, Japan, he combines reconstructive precision with natural-looking results, and teaches plastic surgery at Udayana University."
+  ],
+  "languages": "Indonesian, English",
+  "school": "Udayana University, 2015",
+  "education": [
+   {
+    "title": "Craniomaxillofacial Surgery Consultant",
+    "meta": "2024 · Indonesian College of Plastic Reconstructive and Aesthetic Surgery"
+   },
+   {
+    "title": "Fellowship in Craniomaxillofacial Surgery",
+    "meta": "2023 · Showa University, Japan"
+   },
+   {
+    "title": "Plastic, Reconstructive & Aesthetic Surgery",
+    "meta": "2022 · Udayana University, Denpasar"
+   },
+   {
+    "title": "Medical Doctor (MD)",
+    "meta": "2015 · Udayana University, Denpasar"
+   }
+  ],
+  "memberships": [
+   "Fellow, International College of Surgeons (FICS), 2022",
+   "Indonesian Association of Plastic Reconstructive and Aesthetic Surgeons (INAPRAS), 2022–present",
+   "International Society of Aesthetic Plastic Surgery (ISAPS), 2024–present"
+  ],
+  "conditions": [
+   "Facial and jaw fractures",
+   "Facial trauma and wounds",
+   "Burns and scars",
+   "Skin and soft-tissue defects",
+   "Signs of facial ageing",
+   "Aesthetic concerns of the face and body"
+  ],
+  "treatments": [
+   "Craniomaxillofacial trauma surgery",
+   "Reconstructive plastic surgery",
+   "Aesthetic surgery",
+   "Scar and burn reconstruction"
+  ]
+ },
+ {
+  "slug": "dr-gusti-ayu-putu-sri-satya-mahayani-sp-a",
+  "name": "dr. Gusti Ayu Putu Sri Satya Mahayani, Sp.A",
+  "specialty": "Pediatrics",
+  "title": "Paediatrician",
+  "about": [
+   "dr. Gusti Ayu Putu Sri Satya Mahayani, Sp.A is a Paediatrician consulting at BIMC Nusa Dua and BIMC Kuta. She cares for newborns, infants and children, treating common childhood illnesses and monitoring healthy growth and development. Holding advanced provider-level training in neonatal resuscitation, she aims to give parents clear, reassuring advice at every visit."
+  ],
+  "languages": "Indonesian, English",
+  "school": "Udayana University, 2008",
+  "education": [
+   {
+    "title": "Paediatrics",
+    "meta": "2020 · Udayana University, Denpasar"
+   },
+   {
+    "title": "Medical Doctor (MD)",
+    "meta": "2008 · Udayana University, Denpasar"
+   }
+  ],
+  "memberships": [
+   "Indonesian Paediatric Society (IDAI), Bali Branch, 2020–present"
+  ],
+  "conditions": [
+   "Fever in children",
+   "Cough, cold and respiratory infections",
+   "Diarrhoea and vomiting",
+   "Newborn care",
+   "Growth and development concerns",
+   "Skin rashes and allergies"
+  ],
+  "treatments": [
+   "Paediatric consultation",
+   "Newborn check-ups",
+   "Childhood immunisations",
+   "Growth and development monitoring",
+   "Treatment of childhood illnesses"
+  ]
+ },
+ {
+  "slug": "dr-gusti-ayu-vina-mery-giovani-m-biomed-sp-d-v-e",
+  "name": "dr. Gusti Ayu Vina Mery Giovani, M.Biomed., Sp.D.V.E",
+  "specialty": "Dermatology",
+  "title": "Dermatology, Venereology & Aesthetics",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-i-gusti-agung-made-adnyana-putra-spbtkv-m-kedklin-fiatcvs",
+  "name": "dr. I Gusti Agung Made Adnyana Putra, SpBTKV, M.KedKlin, FIATCVS",
+  "specialty": "Thoracic & Cardiovascular Surgery",
+  "title": "Thoracic, Cardiac & Vascular Surgeon",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-i-gusti-ayu-agung-istri-anteja-m-biomed-sp-pd-finasim",
+  "name": "dr. I Gusti Ayu Agung Istri Anteja, M.Biomed., Sp.PD, FINASIM",
+  "specialty": "Internal Medicine",
+  "title": "Internist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Internal Medicine (PAPDI)"
+  ],
+  "conditions": [
+   "Diabetes",
+   "Hypertension",
+   "Infections",
+   "Digestive complaints",
+   "Thyroid disorders"
+  ],
+  "treatments": [
+   "Health screening",
+   "Chronic disease management",
+   "Diagnostic work-up"
+  ]
+ },
+ {
+  "slug": "dr-i-made-dwijaputra-ayusta-sp-rad-k-nkl",
+  "name": "dr. I Made Dwijaputra Ayusta, Sp.Rad(K)NKL",
+  "specialty": "Radiology",
+  "title": "Neuroradiology, Head and Neck Imaging",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Radiological Society (PDSRI)"
+  ],
+  "conditions": [
+   "Diagnostic imaging",
+   "Image-guided assessment"
+  ],
+  "treatments": [
+   "X-Ray",
+   "CT scan",
+   "Ultrasound",
+   "MRI"
+  ]
+ },
+ {
+  "slug": "dr-i-ngurah-arya-wicaksana-sp-an-ti-subsp-t-i-k",
+  "name": "dr. I Ngurah Arya Wicaksana, Sp.An-TI, Subsp.T.I(K)",
+  "specialty": "Anesthesiology & Pain Management",
+  "title": "Anaesthesiologist & Intensive Care Consultant",
+  "about": [
+   "dr. I Ngurah Arya Wicaksana, Sp.An-TI, Subsp.T.I(K) is an Anaesthesiologist and Intensive Care Consultant at BIMC Nusa Dua and BIMC Kuta. He provides anaesthesia for surgery and procedures and leads the care of critically ill patients who need close monitoring and organ support. He works with BIMC's emergency, surgical and medical teams to stabilise patients and guide their recovery."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Anesthesiology & Intensive Therapy (PERDATIN)"
+  ],
+  "conditions": [
+   "Critical illness",
+   "Severe infection and sepsis",
+   "Breathing failure",
+   "Preparation for surgery",
+   "Pain after surgery"
+  ],
+  "treatments": [
+   "Intensive care management",
+   "Mechanical ventilation",
+   "General and regional anaesthesia",
+   "Central and arterial line placement",
+   "Post-operative pain management"
+  ]
+ },
+ {
+  "slug": "dr-i-putu-gde-budhi-setiawan-n-sp-bs-finps-mh",
+  "name": "dr. I Putu Gde Budhi Setiawan N., Sp.BS, FINPS, MH",
+  "specialty": "Neurosurgery",
+  "title": "Neurosurgeon",
+  "about": [
+   "dr. I Putu Gde Budhi Setiawan N., Sp.BS, FINPS, MH is a Neurosurgeon at BIMC Nusa Dua and BIMC Kuta. He treats conditions of the brain, spine and nerves, including head injuries, slipped discs, pinched nerves and brain and spinal tumours. He works closely with BIMC's emergency, imaging and intensive care teams to provide timely assessment and surgical care when it is needed."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Neurosurgery Society (PERSPEBSI)"
+  ],
+  "conditions": [
+   "Head injuries",
+   "Back and neck pain",
+   "Slipped (herniated) disc",
+   "Pinched nerves and sciatica",
+   "Brain and spinal tumours",
+   "Spinal injuries"
+  ],
+  "treatments": [
+   "Neurosurgical consultation",
+   "Head injury management",
+   "Brain surgery",
+   "Spine surgery",
+   "Spinal decompression"
+  ]
+ },
+ {
+  "slug": "dr-i-wayan-budi-artana-sp-an-m-kes",
+  "name": "dr. I Wayan Budi Artana, Sp.An, M.Kes",
+  "specialty": "Anesthesiology & Pain Management",
+  "title": "Anaesthesiologist",
+  "about": [
+   "dr. I Wayan Budi Artana, Sp.An, M.Kes is an Anaesthesiologist at BIMC Nusa Dua and BIMC Kuta. He provides general and regional anaesthesia and sedation for surgical and diagnostic procedures, together with pain control after surgery. He works closely with BIMC's surgeons and nursing teams to keep patients safe and comfortable from preparation through to recovery."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Anesthesiology & Intensive Therapy (PERDATIN)"
+  ],
+  "conditions": [
+   "Preparation for surgery",
+   "Pain after surgery",
+   "Acute pain",
+   "Critical illness needing intensive care",
+   "Sedation for diagnostic procedures"
+  ],
+  "treatments": [
+   "General anaesthesia",
+   "Regional and spinal anaesthesia",
+   "Procedural sedation",
+   "Post-operative pain management",
+   "Intensive care"
+  ]
+ },
+ {
+  "slug": "dr-jessica-irawan-sp-a",
+  "name": "dr. Jessica Irawan, Sp.A",
+  "specialty": "Pediatrics",
+  "title": "Pediatrician",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-kade-cintya-pramitasari-sp-mk",
+  "name": "dr. Kade Cintya Pramitasari, Sp.MK",
+  "specialty": "Clinical Microbiology",
+  "title": "Clinical Microbiologist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-kadek-ieke-sugeng-kurniawan-sp-rad",
+  "name": "dr. Kadek Ieke Sugeng Kurniawan, Sp.Rad",
+  "specialty": "Radiology",
+  "title": "Radiologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Radiological Society (PDSRI)"
+  ],
+  "conditions": [
+   "Diagnostic imaging",
+   "Image-guided assessment"
+  ],
+  "treatments": [
+   "X-Ray",
+   "CT scan",
+   "Ultrasound",
+   "MRI"
+  ]
+ },
+ {
+  "slug": "dr-komang-putra-tridiyoga-sp-m",
+  "name": "dr. Komang Putra Tridiyoga, Sp.M",
+  "specialty": "Ophthalmology",
+  "title": "Ophthalmologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Ophthalmologists Association (PERDAMI)"
+  ],
+  "conditions": [
+   "Blurred vision",
+   "Cataract",
+   "Glaucoma",
+   "Eye infections",
+   "Dry eye"
+  ],
+  "treatments": [
+   "Eye examination",
+   "Cataract assessment",
+   "Retinal screening"
+  ]
+ },
+ {
+  "slug": "dr-lifea-sp-n",
+  "name": "dr. Lifea, Sp.N",
+  "specialty": "Neurology",
+  "title": "Neurologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Neurological Association (PERDOSNI)"
+  ],
+  "conditions": [
+   "Headache & migraine",
+   "Stroke",
+   "Seizures",
+   "Nerve disorders",
+   "Dizziness"
+  ],
+  "treatments": [
+   "EEG",
+   "Neurological assessment",
+   "Stroke management"
+  ]
+ },
+ {
+  "slug": "dr-made-dwi-yoga-bharata-sp-b-kbd-finacs",
+  "name": "dr. Made Dwi Yoga Bharata, Sp.B. KBD., FINACs",
+  "specialty": "General Surgery",
+  "title": "General Surgeon, Consultant of Digestive System",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Association of Surgeons (IKABI)"
+  ],
+  "conditions": [
+   "Hernia",
+   "Appendicitis",
+   "Gallstones",
+   "Abdominal lumps"
+  ],
+  "treatments": [
+   "Laparoscopic surgery",
+   "Hernia repair",
+   "Minor surgery"
+  ]
+ },
+ {
+  "slug": "dr-made-nian-anggara-sp-p",
+  "name": "dr. Made Nian Anggara, Sp.P",
+  "specialty": "Pulmonology",
+  "title": "Pulmonologist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-made-sugiharta-jasa-sp-kj-k",
+  "name": "dr. Made Sugiharta Jasa, Sp.KJ (K)",
+  "specialty": "Psychiatry",
+  "title": "Psychiatrist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Psychiatric Association (PDSKJI)"
+  ],
+  "conditions": [
+   "Anxiety",
+   "Depression",
+   "Sleep disorders",
+   "Stress management"
+  ],
+  "treatments": [
+   "Psychiatric assessment",
+   "Counselling & therapy",
+   "Medication management"
+  ]
+ },
+ {
+  "slug": "dr-made-surya-kumara-sp-og",
+  "name": "dr. Made Surya Kumara, Sp.OG",
+  "specialty": "Obstetrics & Gynecology",
+  "title": "Obstetrician & Gynecologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "MD, University of Indonesia, 2005",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Obstetrics & Gynecology (POGI)"
+  ],
+  "conditions": [
+   "Pregnancy care",
+   "Menstrual disorders",
+   "Fertility concerns",
+   "Menopause"
+  ],
+  "treatments": [
+   "Antenatal ultrasound",
+   "Pap smear",
+   "Delivery & obstetric care"
+  ]
+ },
+ {
+  "slug": "dr-made-wijaya-sp-rad",
+  "name": "dr. Made Wijaya, Sp.Rad",
+  "specialty": "Radiology",
+  "title": "Radiologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Radiological Society (PDSRI)"
+  ],
+  "conditions": [
+   "Diagnostic imaging",
+   "Image-guided assessment"
+  ],
+  "treatments": [
+   "X-Ray",
+   "CT scan",
+   "Ultrasound",
+   "MRI"
+  ]
+ },
+ {
+  "slug": "dr-mira-dewi-prawira-sp-b-fics",
+  "name": "dr. Mira Dewi Prawira, Sp.B., FICS",
+  "specialty": "General Surgery",
+  "title": "General Surgeon",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Association of Surgeons (IKABI)"
+  ],
+  "conditions": [
+   "Hernia",
+   "Appendicitis",
+   "Gallstones",
+   "Abdominal lumps"
+  ],
+  "treatments": [
+   "Laparoscopic surgery",
+   "Hernia repair",
+   "Minor surgery"
+  ]
+ },
+ {
+  "slug": "dr-monica-intan-sp-t-h-t-b-k-l",
+  "name": "dr. Monica Intan, Sp.T.H.T.B.K.L",
+  "specialty": "ENT (Otorhinolaryngology)",
+  "title": "Otorhinolaryngology Head & Neck Surgeon",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Otorhinolaryngology Head & Neck Surgery (PERHATI-KL)"
+  ],
+  "conditions": [
+   "Tonsillitis",
+   "Sinus infection",
+   "Hoarseness",
+   "Rhinitis",
+   "Nasal polyps",
+   "Ear infection"
+  ],
+  "treatments": [
+   "Nasal endoscopy",
+   "Tonsillectomy",
+   "Hearing assessment"
+  ]
+ },
+ {
+  "slug": "dr-ni-kadek-sulistyaningsih-sp-btkv-m-ked-klin-fiatcvs",
+  "name": "dr. Ni Kadek Sulistyaningsih, Sp.BTKV, M.Ked.Klin, FIATCVS",
+  "specialty": "Thoracic & Cardiovascular Surgery",
+  "title": "Thoracic, Cardiac & Vascular Surgeon",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-ni-nyoman-mahartini-sp-pk-k",
+  "name": "dr. Ni Nyoman Mahartini, Sp.PK(K)",
+  "specialty": "Clinical Pathology",
+  "title": "Clinical Pathologist & Clinical Immunology Consultant",
+  "about": [
+   "dr. Ni Nyoman Mahartini, Sp.PK(K) is a Clinical Pathologist and Clinical Immunology Consultant at BIMC Nusa Dua and BIMC Kuta. She oversees laboratory testing and helps doctors and patients understand blood and immunology results, from routine check-ups to autoimmune, allergy and infection investigations. Her work ensures that test results are accurate, reliable and clearly explained."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Association of Clinical Pathologists (PDS PatKLIn)"
+  ],
+  "conditions": [
+   "Abnormal blood test results",
+   "Autoimmune conditions",
+   "Allergy testing",
+   "Anaemia and blood disorders",
+   "Infection screening"
+  ],
+  "treatments": [
+   "Laboratory test interpretation",
+   "Immunology testing",
+   "Haematology testing",
+   "Clinical chemistry",
+   "Laboratory consultation"
+  ]
+ },
+ {
+  "slug": "dr-ni-nyoman-margiani-sp-rad",
+  "name": "dr. Ni Nyoman Margiani, Sp.Rad",
+  "specialty": "Radiology",
+  "title": "Radiologist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-ni-nyoman-trisna-yuliharti-tersinanda-sp-pd",
+  "name": "dr. Ni Nyoman Trisna Yuliharti Tersinanda, Sp.PD",
+  "specialty": "Internal Medicine",
+  "title": "Internal Medicine",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Internal Medicine (PAPDI)"
+  ],
+  "conditions": [
+   "Diabetes",
+   "Hypertension",
+   "Infections",
+   "Digestive complaints",
+   "Thyroid disorders"
+  ],
+  "treatments": [
+   "Health screening",
+   "Chronic disease management",
+   "Diagnostic work-up"
+  ]
+ },
+ {
+  "slug": "dr-putri-eka-pradnyaning-sp-n",
+  "name": "dr. Putri Eka Pradnyaning, Sp.N",
+  "specialty": "Neurology",
+  "title": "Neurologist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-putu-dewi-pramusita-m-biomed-sp-t-h-t-b-k-l",
+  "name": "dr. Putu Dewi Pramusita, M.Biomed, Sp.T.H.T.B.K.L",
+  "specialty": "ENT (Otorhinolaryngology)",
+  "title": "ENT – Head & Neck Surgeon",
+  "about": [
+   "dr. Putu Dewi Pramusita, M.Biomed, Sp.T.H.T.B.K.L is an Ear, Nose and Throat (ENT) – Head and Neck Surgeon at BIMC Nusa Dua and BIMC Kuta. She treats ear infections, hearing loss, sinus and nasal problems, sore throats, tonsillitis and snoring in both adults and children. She provides thorough in-clinic examinations and procedures, and explains treatment options in a clear, reassuring way."
+  ],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Otorhinolaryngology Head & Neck Surgery (PERHATI-KL)"
+  ],
+  "conditions": [
+   "Ear infections and ear pain",
+   "Hearing loss",
+   "Sinusitis",
+   "Blocked nose and nasal allergies",
+   "Sore throat and tonsillitis",
+   "Snoring",
+   "Vertigo"
+  ],
+  "treatments": [
+   "ENT consultation",
+   "Ear cleaning and wax removal",
+   "Nasal endoscopy",
+   "Tonsil surgery",
+   "Foreign body removal"
+  ]
+ },
+ {
+  "slug": "dr-putu-laksmi-anggari-putri-duarsa-sp-kk-findsdv",
+  "name": "dr. Putu Laksmi Anggari Putri Duarsa, Sp.KK, FINDSDV",
+  "specialty": "Dermatology",
+  "title": "Dermatology",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Society of Dermatology & Venereology (PERDOSKI)"
+  ],
+  "conditions": [
+   "Acne",
+   "Eczema & dermatitis",
+   "Skin infections",
+   "Pigmentation",
+   "Hair loss"
+  ],
+  "treatments": [
+   "Skin examination",
+   "Chemical peel",
+   "Minor skin surgery"
+  ]
+ },
+ {
+  "slug": "dr-rebecca-mutia-agustina-silaen-spkj",
+  "name": "dr. Rebecca Mutia Agustina Silaen, SpKJ",
+  "specialty": "Psychiatry",
+  "title": "Psychiatrist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "dr-wayan-aryadana-spjp-k-i-k-fiha-fica-fascc-fscai",
+  "name": "dr. Wayan Aryadana, SpJP, K.I.(K), FIHA, FICA, FAsCC, FSCAI",
+  "specialty": "Cardiology",
+  "title": "Interventional Cardiologist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "Faculty of Medicine, Udayana University",
+  "education": [],
+  "memberships": [
+   "Indonesian Heart Association (FIHA)",
+   "Fellow, Asian-Pacific Society of Cardiology",
+   "Society for Cardiovascular Angiography and Interventions (FSCAI)"
+  ],
+  "conditions": [
+   "Chest pain",
+   "Hypertension",
+   "Arrhythmia",
+   "Heart failure",
+   "High cholesterol"
+  ],
+  "treatments": [
+   "ECG",
+   "Echocardiography",
+   "Treadmill stress test"
+  ]
+ },
+ {
+  "slug": "dr-yanitama-putri-sp-a",
+  "name": "dr. Yanitama Putri, Sp.A",
+  "specialty": "Pediatrics",
+  "title": "Pediatrician",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Pediatric Society (IDAI)"
+  ],
+  "conditions": [
+   "Fever & infections",
+   "Growth & development concerns",
+   "Asthma & allergies",
+   "Common childhood illnesses",
+   "Nutrition & feeding"
+  ],
+  "treatments": [
+   "Well-child check-ups",
+   "Immunisation",
+   "Developmental screening"
+  ]
+ },
+ {
+  "slug": "drg-anak-agung-ngurah-cahya-satria-putra",
+  "name": "drg. Anak Agung Ngurah Cahya Satria Putra",
+  "specialty": "Dentistry & Oral Surgery",
+  "title": "Dentist",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Dental Association (PDGI)"
+  ],
+  "conditions": [
+   "Toothache",
+   "Gum disease",
+   "Impacted teeth",
+   "Oral lesions"
+  ],
+  "treatments": [
+   "Dental examination",
+   "Extraction & oral surgery",
+   "Scaling & polish"
+  ]
+ },
+ {
+  "slug": "drg-maria-brigitta-ekayanti",
+  "name": "drg. Maria Brigitta Ekayanti",
+  "specialty": "Dentistry & Oral Surgery",
+  "title": "Dentist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "drg-rizky-mega-chandra",
+  "name": "drg. Rizky Mega Chandra",
+  "specialty": "Dentistry & Oral Surgery",
+  "title": "Dentist",
+  "about": [],
+  "languages": "",
+  "school": "",
+  "education": [],
+  "memberships": [],
+  "conditions": [],
+  "treatments": []
+ },
+ {
+  "slug": "prof-dr-dr-putu-anda-tusta-adiputra-sp-b-subsp-onk-k",
+  "name": "Prof. Dr. dr. Putu Anda Tusta Adiputra, Sp.B, Subsp.Onk (K)",
+  "specialty": "General Surgery",
+  "title": "General Surgeon and Surgical Oncologist Consultant",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "Medical Doctor, Udayana University, Bali, 1999",
+  "education": [
+   {
+    "title": "Consultant, Surgical Oncology (Subsp.Onk)",
+    "meta": "2010 · PERABOI, Indonesia"
+   },
+   {
+    "title": "Medical Doctor",
+    "meta": "1999 · Udayana University, Bali"
+   }
+  ],
+  "memberships": [
+   "Indonesian Surgical Oncology Society (PERABOI)",
+   "Indonesian Society of Oncology (POI)",
+   "Indonesian Palliative Society (MPI)",
+   "Fellow, International College of Surgeons (FICS)"
+  ],
+  "conditions": [
+   "Hernia",
+   "Appendicitis",
+   "Gallstones",
+   "Abdominal lumps"
+  ],
+  "treatments": [
+   "Laparoscopic surgery",
+   "Hernia repair",
+   "Minor surgery"
+  ]
+ },
+ {
+  "slug": "prof-dr-dr-tjokorda-gde-bagus-mahadewa-m-kes-sp-bs-k-spinal-fics-finss",
+  "name": "Prof. Dr. dr. Tjokorda Gde Bagus Mahadewa, M.Kes., Sp.BS (K) Spinal, FICS, FINSS",
+  "specialty": "Neurosurgery",
+  "title": "Neuro and Spine Surgery",
+  "about": [],
+  "languages": "Indonesian, English",
+  "school": "",
+  "education": [],
+  "memberships": [
+   "Indonesian Medical Association (IDI)",
+   "Indonesian Neurosurgery Society (PERSPEBSI)"
+  ],
+  "conditions": [
+   "Brain tumours",
+   "Spinal disorders",
+   "Head injury",
+   "Nerve compression"
+  ],
+  "treatments": [
+   "Craniotomy",
+   "Spine surgery",
+   "Minimally invasive neurosurgery"
+  ]
+ }
+]

@@ -1,0 +1,908 @@
+[
+ {
+  "name": "ADAC German",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/adac.webp"
+ },
+ {
+  "name": "Aetna",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/aetna.webp"
+ },
+ {
+  "name": "AIG General Insurance Co., Ltd",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": "/img/insurers/aig.webp"
+ },
+ {
+  "name": "AIG Travel Asia Pacific Pte Ltd",
+  "country": "Malaysia",
+  "cat": "intl",
+  "logo": "/img/insurers/aig.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Amsterdam",
+  "country": "Netherlands",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Australia",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Czech",
+  "country": "Czech Republic",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Italy",
+  "country": "Italy",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Switzerland",
+  "country": "Switzerland",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Global Assistance USA",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Allianz Ireland",
+  "country": "Ireland",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "ANWB Netherlands",
+  "country": "Netherlands",
+  "cat": "intl",
+  "logo": "/img/insurers/anwb.webp"
+ },
+ {
+  "name": "APRIL Assistance (Thailand) Co., Ltd.",
+  "country": "Thailand",
+  "cat": "intl",
+  "logo": "/img/insurers/april.webp"
+ },
+ {
+  "name": "Asian Assistance Thailand",
+  "country": "Thailand",
+  "cat": "intl",
+  "logo": "/img/insurers/asian-assistance.webp"
+ },
+ {
+  "name": "ATMS",
+  "country": "India",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Australasian Assistance",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "AWP Service Deutschland GmbH",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "AWP Services Singapore Pte. Ltd.",
+  "country": "Singapore",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "AXA Assistance Japan K.K.",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": "/img/insurers/axa.webp"
+ },
+ {
+  "name": "AXA Assistance Singapore",
+  "country": "Singapore",
+  "cat": "intl",
+  "logo": "/img/insurers/axa.webp"
+ },
+ {
+  "name": "AXA Germany",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/axa.webp"
+ },
+ {
+  "name": "Balt Assistance Ltd.",
+  "country": "Russia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "CEGA Insurance",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Celta Assistance",
+  "country": "Italy",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "EgyCross Assistance",
+  "country": "Spain",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Emergency Assistance Japan",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": "/img/insurers/emergency-assistance-japan.webp"
+ },
+ {
+  "name": "Euro-Centre Thailand",
+  "country": "Thailand",
+  "cat": "intl",
+  "logo": "/img/insurers/euro-center.webp"
+ },
+ {
+  "name": "Eurocross Belgium",
+  "country": "Belgium",
+  "cat": "intl",
+  "logo": "/img/insurers/eurocross.webp"
+ },
+ {
+  "name": "Eurocross Czech",
+  "country": "Czech Republic",
+  "cat": "intl",
+  "logo": "/img/insurers/eurocross.webp"
+ },
+ {
+  "name": "Eurocross Netherland",
+  "country": "Netherlands",
+  "cat": "intl",
+  "logo": "/img/insurers/eurocross.webp"
+ },
+ {
+  "name": "Europ Assistance Argentina",
+  "country": "Argentina",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Austria",
+  "country": "Austria",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Belgium",
+  "country": "Belgium",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Brazil",
+  "country": "Brazil",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Chile",
+  "country": "Chile",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance China",
+  "country": "China",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Czech Republic",
+  "country": "Czech Republic",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Denmark",
+  "country": "Denmark",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance France",
+  "country": "France",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Germany",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Greece",
+  "country": "Greece",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Hungary",
+  "country": "Hungary",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance India",
+  "country": "India",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Italy",
+  "country": "Italy",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Oceania",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Pacifique",
+  "country": "French Polynesia",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Poland",
+  "country": "Poland",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Portugal",
+  "country": "Portugal",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Russian",
+  "country": "Russia",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance South African",
+  "country": "South Africa",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Spain",
+  "country": "Spain",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Switzerland S.A.",
+  "country": "Switzerland",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance Turkey",
+  "country": "Turkey",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance UK",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Europ Assistance USA",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/europ-assistance.webp"
+ },
+ {
+  "name": "Falck Global Assistance China",
+  "country": "China",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Denmark",
+  "country": "Denmark",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance India",
+  "country": "India",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Norway",
+  "country": "Norway",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Spain",
+  "country": "Spain",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Sweden",
+  "country": "Sweden",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Thailand",
+  "country": "Thailand",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance Turkey",
+  "country": "Turkey",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "Falck Global Assistance US",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/falck.webp"
+ },
+ {
+  "name": "First Assist - UK",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "First Assistance NZ",
+  "country": "New Zealand",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Global Voyager Assistance",
+  "country": "Russia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "GMC HENNER",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/gmc-henner.webp"
+ },
+ {
+  "name": "Goa Healthcare, India",
+  "country": "India",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "GOUDA",
+  "country": "Denmark",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Healix Global Provider New Zealand",
+  "country": "New Zealand",
+  "cat": "intl",
+  "logo": "/img/insurers/healix.webp"
+ },
+ {
+  "name": "Healix Global Provider UK",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/healix.webp"
+ },
+ {
+  "name": "HTH Worldwide",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/hth-worldwide.webp"
+ },
+ {
+  "name": "IMA France",
+  "country": "France",
+  "cat": "intl",
+  "logo": "/img/insurers/ima.webp"
+ },
+ {
+  "name": "ITMS",
+  "country": "Indonesia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "JI Insurance",
+  "country": "Indonesia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Medic Air International",
+  "country": "France",
+  "cat": "intl",
+  "logo": "/img/insurers/medic-air.webp"
+ },
+ {
+  "name": "Morgan Price International Healthcare Ltd",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/morgan-price.webp"
+ },
+ {
+  "name": "MUTAS Belgium",
+  "country": "Belgium",
+  "cat": "intl",
+  "logo": "/img/insurers/mutas.webp"
+ },
+ {
+  "name": "Net Service",
+  "country": "Spain",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "NIB Travel Services",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": "/img/insurers/nib.webp"
+ },
+ {
+  "name": "REMED Assistance",
+  "country": "Turkey",
+  "cat": "intl",
+  "logo": "/img/insurers/remed-assistance.webp"
+ },
+ {
+  "name": "Roland Assistance GmbH",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": "/img/insurers/roland-assistance.webp"
+ },
+ {
+  "name": "Thomas Miller Claims Management, Ltd",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/thomas-miller.webp"
+ },
+ {
+  "name": "United Healthcare Global",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/unitedhealthcare-global.webp"
+ },
+ {
+  "name": "William Russell",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/william-russell.webp"
+ },
+ {
+  "name": "World Travel Protection Pty Ltd",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": "/img/insurers/world-travel-protection.webp"
+ },
+ {
+  "name": "221 Assist",
+  "country": "Indonesia",
+  "cat": "intl",
+  "logo": "/img/insurers/221-assist.webp"
+ },
+ {
+  "name": "Allianz Global Assistance Belgium",
+  "country": "Belgium",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "Almeda",
+  "country": "Germany",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "AWP France SAS",
+  "country": "France",
+  "cat": "intl",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "AXA Malaysia (Asia Assistance)",
+  "country": "Malaysia",
+  "cat": "intl",
+  "logo": "/img/insurers/axa.webp"
+ },
+ {
+  "name": "BUPA Denmark",
+  "country": "Denmark",
+  "cat": "intl",
+  "logo": "/img/insurers/bupa.webp"
+ },
+ {
+  "name": "BUPA UK",
+  "country": "United Kingdom",
+  "cat": "intl",
+  "logo": "/img/insurers/bupa.webp"
+ },
+ {
+  "name": "Generali Global Health",
+  "country": "Canada",
+  "cat": "intl",
+  "logo": "/img/insurers/generali.webp"
+ },
+ {
+  "name": "GeoBlue Global Health",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/geoblue.webp"
+ },
+ {
+  "name": "GMMI",
+  "country": "USA",
+  "cat": "intl",
+  "logo": "/img/insurers/gmmi.webp"
+ },
+ {
+  "name": "QBE Insurance / Omega",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Sompo Japan",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": "/img/insurers/sompo.webp"
+ },
+ {
+  "name": "SOS Amsterdam",
+  "country": "Netherlands",
+  "cat": "intl",
+  "logo": "/img/insurers/sos-international.webp"
+ },
+ {
+  "name": "Vanbreda International",
+  "country": "Belgium",
+  "cat": "intl",
+  "logo": "/img/insurers/vanbreda.webp"
+ },
+ {
+  "name": "WE Assist",
+  "country": "Australia",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "CIGNA / Vanbreda",
+  "country": "Worldwide",
+  "cat": "intl",
+  "logo": "/img/insurers/cigna.webp"
+ },
+ {
+  "name": "AIA FINANCIAL INDONESIA",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/aia.webp"
+ },
+ {
+  "name": "Mandiri Inhealth",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/mandiri-inhealth.webp"
+ },
+ {
+  "name": "Assist Card",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/assist-card.webp"
+ },
+ {
+  "name": "ASURANSI BINA DANA ARTHA (ABDA), PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/abda.webp"
+ },
+ {
+  "name": "ASURANSI JIWA BCA, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/bca-life.webp"
+ },
+ {
+  "name": "ASURANSI JIWA SEQUIS LIFE, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/sequis.webp"
+ },
+ {
+  "name": "ASURANSI RELIANCE INDONESIA, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/reliance.webp"
+ },
+ {
+  "name": "ASURANSI UMUM MEGA",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/mega-insurance.webp"
+ },
+ {
+  "name": "AXA INSURANCE INDONESIA (AXA INSURANCE)",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/axa.webp"
+ },
+ {
+  "name": "BNI LIfe Insurance",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/bni-life.webp"
+ },
+ {
+  "name": "Chubb",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/chubb.webp"
+ },
+ {
+  "name": "Fullerton Health Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/fullerton-health.webp"
+ },
+ {
+  "name": "FWD LIFE INSURANCE, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/fwd.webp"
+ },
+ {
+  "name": "Global Assistance",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/global-assistance.webp"
+ },
+ {
+  "name": "HANWHA LIFE INSURANCE INDONESIA, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/hanwha.webp"
+ },
+ {
+  "name": "International SOS Bali",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/international-sos.webp"
+ },
+ {
+  "name": "International SOS Jakarta",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/international-sos.webp"
+ },
+ {
+  "name": "Jasa Raharja",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/jasa-raharja.webp"
+ },
+ {
+  "name": "Jasa Raharja Putera",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/jasaraharja-putera.webp"
+ },
+ {
+  "name": "Jasindo",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/jasindo.webp"
+ },
+ {
+  "name": "LIPPO LIFE ASSURANCE, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/lippo-life.webp"
+ },
+ {
+  "name": "Medika Plaza",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/medika-plaza.webp"
+ },
+ {
+  "name": "Mitsui Sumitomo",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/mitsui-sumitomo.webp"
+ },
+ {
+  "name": "Prudential Insurance",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/prudential.webp"
+ },
+ {
+  "name": "CAR Life Insurance",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/car-life-insurance.webp"
+ },
+ {
+  "name": "PT Lippo General Insurance, Tbk",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/lippo-general-insurance.webp"
+ },
+ {
+  "name": "PT. Asuransi Allianz Life Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "PT. Asuransi Jiwa Generali Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/generali.webp"
+ },
+ {
+  "name": "PT. Asuransi Jiwa Manulife Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/manulife.webp"
+ },
+ {
+  "name": "PT. AZP Services Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/allianz.webp"
+ },
+ {
+  "name": "SUN LIFE FINANCIAL INDONESIA, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/sun-life.webp"
+ },
+ {
+  "name": "ZURICH ASURANSI INDONESIA TBK, PT",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/zurich.webp"
+ },
+ {
+  "name": "Asia Assistance International, Jakarta",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": null
+ },
+ {
+  "name": "GAMI Jakarta (MEDILUM)",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": null
+ },
+ {
+  "name": "Penta Medika",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": null
+ },
+ {
+  "name": "Tirta Medical Travelers",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/tirta-medical.webp"
+ },
+ {
+  "name": "Tokio Marine",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/tokio-marine.webp"
+ },
+ {
+  "name": "AdMedika",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/admedika.webp"
+ },
+ {
+  "name": "Astra Life",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/astra-life.webp"
+ },
+ {
+  "name": "AA International Indonesia",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/aa-international.webp"
+ },
+ {
+  "name": "Inova Care",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/inova-care.webp"
+ },
+ {
+  "name": "Commonwealth Life",
+  "country": "Indonesia",
+  "cat": "local",
+  "logo": "/img/insurers/commonwealth-life.webp"
+ },
+ {
+  "name": "H.S. Insurance",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Sony Assurance",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Aioi Nissay Dowa Insurance",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "SBI Insurance",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Nisshin Fire & Marine Insurance",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ },
+ {
+  "name": "Prestige International",
+  "country": "Japan",
+  "cat": "intl",
+  "logo": null
+ }
+]

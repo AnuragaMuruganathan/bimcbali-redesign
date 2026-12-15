@@ -1,0 +1,51 @@
+{
+  "site": "bimchospitalkuta",
+  "industry": "hospital",
+  "style": {
+    "primary": "#16 3D / Spatial UI",
+    "supporting": [
+      "#18 Cinematic Scrollytelling",
+      "#4 Swiss / International Typographic Style"
+    ],
+    "layout": [
+      "#64 Full-Bleed Image Design"
+    ],
+    "interaction": [
+      "#71 Micro-interaction-Driven UI"
+    ]
+  },
+  "fonts": [
+    "Hind"
+  ],
+  "palette": [
+    "#0360A9",
+    "#D81F26"
+  ],
+  "hero": "a 3D human body made of 128 flat slices, like the hospital's 128-slice CT scanner; tap where it hurts and that part turns red and shows the doctors for it",
+  "sections": [
+    "tap-the-body hero",
+    "head, chest, belly and knees scanned by scrolling",
+    "emergency photo with one huge phone number",
+    "wall of 54 faces",
+    "price slabs as long as the price",
+    "three giant room words",
+    "giant insurer question",
+    "live Bali clock and map",
+    "compact navy footer"
+  ],
+  "motifs": [
+    "horizontal slices that slide into line",
+    "red scan line that swaps the body's colours"
+  ],
+  "components": [
+    "SlicedBody",
+    "SliceHeadline",
+    "FaceWall",
+    "PriceSlabs",
+    "RoomWords",
+    "InsurerQuestion",
+    "BaliClock"
+  ],
+  "header": "sticky white bar, logo left, menu right, red emergency call tab",
+  "footer": "compact navy, one line"
+}

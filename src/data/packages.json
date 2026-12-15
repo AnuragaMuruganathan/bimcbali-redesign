@@ -1,0 +1,326 @@
+[
+ {
+  "slug": "arthroscopy",
+  "title": "Arthroscopy Surgery",
+  "category": "Orthopedic surgery",
+  "price": "Rp 180,000,000",
+  "image": "/img/package-arthroscopy.webp",
+  "lead": "Minimally invasive joint surgery: 2 nights’ stay, premium implant, physiotherapy and hotel transfers.",
+  "body": [
+   "Keyhole surgery to repair a joint through small incisions, with two nights in hospital, a premium implant, physiotherapy and hotel transfers."
+  ],
+  "includes": [
+   "2-night hospitalization",
+   "Inpatient consumables & medication (3D2N)",
+   "2× physiotherapy sessions",
+   "Take-home medications",
+   "Premium-quality implant",
+   "Complimentary hotel transfer (to & from BIMC Kuta)"
+  ],
+  "terms": [
+   "Prices are per person and are confirmed at the time of booking.",
+   "A valid ID or passport is required for all appointments.",
+   "Please arrive 15 minutes early; any fasting or preparation instructions are shared when you book.",
+   "Rescheduling is welcome with at least 24 hours’ notice.",
+   "Findings referred to a specialist are billed separately from the package.",
+   "Packages are non-transferable and valid for single use unless stated otherwise."
+  ]
+ },
+ {
+  "slug": "dental-date",
+  "title": "Dental Date (Scaling for 2)",
+  "category": "Dental",
+  "price": "Rp 599,000",
+  "image": "/img/package-dental-date.webp",
+  "lead": "Scale and polish for two: dentist consultation and cleaning for a pair.",
+  "body": [
+   "The same consultation, scale and polish, priced for two people in one visit."
+  ],
+  "includes": [
+   "Dentist consultation for 2 pax",
+   "Plaque & stain removal for 2 pax"
+  ],
+  "terms": [
+   "Bring your identity card (KTP / KITAS / passport).",
+   "Complete the pre-assessment form provided by the hospital."
+  ]
+ },
+ {
+  "slug": "dental-scaling",
+  "title": "Dental Scaling",
+  "category": "Dental",
+  "price": "Rp 325,000",
+  "image": "/img/package-dental-scaling.webp",
+  "lead": "A professional scale and polish with a dentist consultation.",
+  "body": [
+   "A dentist removes plaque and staining and polishes the teeth, after a short check of your gums and enamel."
+  ],
+  "includes": [
+   "Dentist consultation",
+   "Plaque & stain removal"
+  ],
+  "terms": [
+   "Bring your identity card (KTP / KITAS / passport).",
+   "Complete the pre-assessment form provided by the hospital."
+  ]
+ },
+ {
+  "slug": "dental-whitening",
+  "title": "Dental Whitening",
+  "category": "Dental",
+  "price": "Rp 3,499,000",
+  "image": "/img/package-dental-whitening.webp",
+  "lead": "Professional in-clinic teeth whitening with a dentist consultation.",
+  "body": [
+   "Whitening carried out in the chair by a dentist, starting with a consultation to check the treatment suits your teeth."
+  ],
+  "includes": [
+   "Dentist consultation",
+   "Dental whitening"
+  ],
+  "terms": [
+   "Bring your identity card (KTP / KITAS / passport).",
+   "Complete the pre-assessment form provided by the hospital."
+  ]
+ },
+ {
+  "slug": "genomic-test",
+  "title": "Genomic Test",
+  "category": "Health screening",
+  "price": "Rp 5,600,000",
+  "image": "/img/package-genomic-test.webp",
+  "lead": "A personalised nutrition and fitness report with a nutrition specialist consultation.",
+  "body": [
+   "A DNA-based report on how your body handles food and exercise, talked through with a nutrition specialist."
+  ],
+  "includes": [
+   "Genomic (DNA) test",
+   "Nutrition specialist consultation",
+   "Personalised nutrition & fitness report"
+  ],
+  "terms": [
+   "Fill out the online registration form from your WhatsApp appointment confirmation and bring a valid ID.",
+   "Before the swab: do not brush your teeth, and avoid lipstick or lip balm, alcohol and smoking.",
+   "Tell the nurse about any current medication and rest well beforehand."
+  ]
+ },
+ {
+  "slug": "hip-replacement",
+  "title": "Total Hip Replacement",
+  "category": "Orthopedic surgery",
+  "price": "Rp 180,000,000",
+  "image": "/img/package-hip-replacement.webp",
+  "lead": "Total hip replacement with a premium implant: 3 nights’ stay, physiotherapy, physiatrist review and hotel transfers.",
+  "body": [
+   "A total hip replacement using a premium implant, covering three nights in hospital, physiotherapy, a physiatrist review and hotel transfers."
+  ],
+  "includes": [
+   "3-night hospitalization",
+   "Inpatient consumables & medication (4D3N)",
+   "3× physiotherapy sessions",
+   "1× physiatrist consultation",
+   "Take-home medications",
+   "Premium-quality implant",
+   "Complimentary hotel transfer (to & from BIMC Kuta)"
+  ],
+  "terms": [
+   "Prices are per person and are confirmed at the time of booking.",
+   "A valid ID or passport is required for all appointments.",
+   "Please arrive 15 minutes early; any fasting or preparation instructions are shared when you book.",
+   "Rescheduling is welcome with at least 24 hours’ notice.",
+   "Findings referred to a specialist are billed separately from the package.",
+   "Packages are non-transferable and valid for single use unless stated otherwise."
+  ]
+ },
+ {
+  "slug": "influenza-vaccination",
+  "title": "Influenza Vaccination",
+  "category": "Vaccination",
+  "price": "Rp 300,000",
+  "image": "/img/package-influenza-vaccination.webp",
+  "lead": "A yearly flu shot that cuts the risk of influenza by 40–60% and guards against complications such as pneumonia.",
+  "body": [
+   "One shot a year. It cuts your chance of catching flu by 40 to 60% and, more to the point, keeps a case from turning into pneumonia."
+  ],
+  "includes": [
+   "Reduces the risk of getting the flu by 40–60%",
+   "Prevents serious complications such as pneumonia and lung infection",
+   "Protects vulnerable groups: children, the elderly, pregnant women and people with chronic illness",
+   "Reduces the spread of flu in the community"
+  ],
+  "terms": [
+   "Prices are per person and are confirmed at the time of booking.",
+   "A valid ID or passport is required for all appointments.",
+   "Please arrive 15 minutes early; any fasting or preparation instructions are shared when you book.",
+   "Rescheduling is welcome with at least 24 hours’ notice.",
+   "Findings referred to a specialist are billed separately from the package.",
+   "Packages are non-transferable and valid for single use unless stated otherwise."
+  ]
+ },
+ {
+  "slug": "mcu-comprehensive",
+  "title": "Medical Check-Up: Comprehensive",
+  "category": "Health screening",
+  "price": "Rp 1,700,000",
+  "image": "/img/package-mcu-comprehensive.webp",
+  "lead": "Our most complete check: adds thyroid function, stool analysis and a detailed lifestyle review.",
+  "body": [
+   "The widest of our Kuta check-ups: the Diamond tests plus thyroid function, stool analysis and a proper conversation about how you live."
+  ],
+  "includes": [
+   "Comprehensive questionnaire: medical, family & lifestyle history",
+   "Physical exam, color-blind test & eye vision",
+   "ECG",
+   "Chest X-ray",
+   "Complete blood count & extended liver function",
+   "Kidney function & uric acid",
+   "Fasting glucose & lipid profile",
+   "Thyroid function test (TSHs)",
+   "Complete urinalysis & stool analysis"
+  ],
+  "terms": [
+   "Fill out the online registration form from your WhatsApp appointment confirmation and bring a valid ID (KTP / KITAS / passport).",
+   "Radiology: no jewellery or metal accessories. Tell our staff about any plate or screw fixation, heart stent or dentures, and inform us of any pregnancy.",
+   "Laboratory: fast 10–12 hours beforehand (plain water is fine) and avoid supplements, alcohol and smoking.",
+   "Bring or wear your glasses, tell the nurse about any current medication, and rest well before your check-up."
+  ]
+ },
+ {
+  "slug": "mcu-diamond",
+  "title": "Medical Check-Up: Diamond",
+  "category": "Health screening",
+  "price": "Rp 1,500,000",
+  "image": "/img/package-mcu-diamond.webp",
+  "lead": "Comprehensive screen adding abdominal ultrasound, HbA1c and an extended liver panel.",
+  "body": [
+   "Everything in the Ruby check, with an abdominal ultrasound, an HbA1c reading and a fuller liver panel added."
+  ],
+  "includes": [
+   "Everything in the Ruby screen",
+   "Abdominal ultrasound",
+   "Extended liver function (Gamma GT, total bilirubin, alkaline phosphatase)",
+   "HbA1c diabetes screening",
+   "Full blood count",
+   "Kidney function & uric acid",
+   "Lipid profile & cholesterol"
+  ],
+  "terms": [
+   "Fill out the online registration form from your WhatsApp appointment confirmation and bring a valid ID (KTP / KITAS / passport).",
+   "Radiology: no jewellery or metal accessories. Tell our staff about any plate or screw fixation, heart stent or dentures, and inform us of any pregnancy.",
+   "Laboratory: fast 10–12 hours beforehand (plain water is fine) and avoid supplements, alcohol and smoking.",
+   "Bring or wear your glasses, tell the nurse about any current medication, and rest well before your check-up.",
+   "Abdominal ultrasound: fast 4–6 hours and arrive with a full bladder (drink plenty of water and refrain from urinating)."
+  ]
+ },
+ {
+  "slug": "mcu-ruby",
+  "title": "Medical Check-Up: Ruby",
+  "category": "Health screening",
+  "price": "Rp 900,000",
+  "image": "/img/package-mcu-ruby.webp",
+  "lead": "Essential annual check: vital signs, ECG, chest X-ray, blood, kidney, liver and diabetes screening.",
+  "body": [
+   "The yearly basics in one visit: vital signs, an ECG, a chest X-ray, and blood work covering kidney, liver and blood sugar."
+  ],
+  "includes": [
+   "Physical exam, vital signs & head-to-toe examination",
+   "Scoliosis risk screening",
+   "Color-blind test & eye vision (Snellen)",
+   "ECG",
+   "Chest X-ray",
+   "Complete urinalysis",
+   "Complete blood count",
+   "Liver function (ALT, AST)",
+   "Kidney function (ureum, creatinine, uric acid)",
+   "Fasting glucose",
+   "Lipid profile & cholesterol (total, HDL, LDL, triglyceride)",
+   "Food & beverage"
+  ],
+  "terms": [
+   "Fill out the online registration form from your WhatsApp appointment confirmation and bring a valid ID (KTP / KITAS / passport).",
+   "Radiology: no jewellery or metal accessories. Tell our staff about any plate or screw fixation, heart stent or dentures, and inform us of any pregnancy.",
+   "Laboratory: fast 10–12 hours beforehand (plain water is fine) and avoid supplements, alcohol and smoking.",
+   "Bring or wear your glasses, tell the nurse about any current medication, and rest well before your check-up.",
+   "A complete examination takes between 2 and 6 hours, depending on the package taken.",
+   "Additional investigations may be needed, depending on the doctor’s assessment, your test results and your medical history.",
+   "Blood tests: fast for 8–10 hours beforehand, plain water only. Avoid coffee, tea and supplements; your regular medication is allowed.",
+   "Abdominal ultrasound: fast for 4–6 hours, drink a bottle of water an hour before, and hold your urine for 30 minutes before the examination.",
+   "ECG and treadmill: wear comfortable clothes and shoes (sports shoes are best). Tell us about any history of heart problems. The treadmill test is not performed with severe heart problems, balance or coordination problems, or a severe herniated disc."
+  ]
+ },
+ {
+  "slug": "std-screening",
+  "title": "STD Screening",
+  "category": "Health screening",
+  "price": "Rp 1,999,000",
+  "image": "/img/package-std-screening.webp",
+  "lead": "Confidential screening: doctor consultation with HIV, syphilis, gonorrhoea, chlamydia and hepatitis testing.",
+  "body": [
+   "A private screen for sexually transmitted infections (HIV, syphilis, gonorrhoea, chlamydia and hepatitis), reviewed with a doctor. Results stay between you and the clinician."
+  ],
+  "includes": [
+   "Doctor consultation",
+   "HIV test",
+   "Syphilis test (TPHA)",
+   "Gonorrhea + chlamydia",
+   "Hepatitis B (incl. Anti-HBs)",
+   "Hepatitis C"
+  ],
+  "terms": [
+   "Fill out the online registration form from your WhatsApp appointment confirmation.",
+   "Bring your identity card (KTP / KITAS / passport).",
+   "Complete the pre-assessment form provided by the hospital."
+  ]
+ },
+ {
+  "slug": "tkr-robotic",
+  "title": "TKR Robotic Surgery",
+  "category": "Orthopedic surgery",
+  "price": "Rp 225,000,000",
+  "image": "/img/package-tkr-robotic.webp",
+  "lead": "Robotic-assisted total knee replacement: 3 nights’ stay, premium implant, physiotherapy and complimentary hotel transfers.",
+  "body": [
+   "A total knee replacement guided by a robotic system, with three nights in hospital, a premium implant, physiotherapy and transfers to and from your hotel."
+  ],
+  "includes": [
+   "3-night hospitalization",
+   "Inpatient consumables & medication (4D3N)",
+   "3× physiotherapy sessions",
+   "1× physiatrist consultation",
+   "Take-home medications",
+   "Premium-quality implant",
+   "Complimentary hotel transfer (to & from BIMC Kuta)"
+  ],
+  "terms": [
+   "Prices are per person and are confirmed at the time of booking.",
+   "A valid ID or passport is required for all appointments.",
+   "Please arrive 15 minutes early; any fasting or preparation instructions are shared when you book.",
+   "Rescheduling is welcome with at least 24 hours’ notice.",
+   "Findings referred to a specialist are billed separately from the package.",
+   "Packages are non-transferable and valid for single use unless stated otherwise."
+  ]
+ },
+ {
+  "slug": "visa-medical",
+  "title": "Visa Medical Check-Up",
+  "category": "Health screening",
+  "price": "From Rp 680,000",
+  "image": "/img/package-visa-medical.webp",
+  "lead": "Official panel hospital for Australia, New Zealand, UK, Canada, Cook Island and South Korea visa medicals, available every day.",
+  "body": [
+   "We are an approved panel hospital for visa medicals to Australia, New Zealand, the UK, Canada, the Cook Islands and South Korea, with appointments every day of the week."
+  ],
+  "includes": [
+   "Panel-physician examination (Australia, New Zealand, UK, Canada; also Cook Islands & South Korea)",
+   "Chest X-ray and tests as required by the destination country",
+   "eMedical / upfront medical support (AU, NZ, Canada)",
+   "Available every day; price varies by country and test set (Rp 680,000 – Rp 7,367,000)"
+  ],
+  "terms": [
+   "Bring your original passport and any referral from the destination country (HAP ID for Australia, NZHR/NZER for New Zealand, IME for Canada, embassy forms for Cook Islands / South Korea).",
+   "Bring COVID-19 vaccine certificates, any previous chest X-rays, relevant specialist reports and prescription glasses or contact lenses.",
+   "UK & South Korea: TB screening by appointment; bring the required photographs.",
+   "Come in good health (no fever, cough or flu) and not during menstruation; no fasting needed; drink enough water."
+  ]
+ }
+]
